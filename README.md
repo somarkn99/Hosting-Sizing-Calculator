@@ -1,5 +1,7 @@
 # 📖 Hosting Sizing Calculator – User Guide
 
+📌 **Google Sheet Link:** [Open the Calculator](https://docs.google.com/spreadsheets/d/1cw3d0st85j5x7Qzaq8vFxGy8P2UPkAW7VCdQYyvEciU/edit?usp=sharing)
+
 ## 1️⃣ Entering Data (Inputs)
 Fill in the blue column (C) with your project details:
 
